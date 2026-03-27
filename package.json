@@ -15,7 +15,7 @@
     "responsive",
     "purple-theme"
   ],
-  "author": "Victor",
+  "author": "Nick",
   "license": "MIT",
   "devDependencies": {
     "live-server": "^1.2.2",

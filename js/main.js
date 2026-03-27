@@ -1,6 +1,4 @@
-// ====================
-// CONTAGEM REGRESSIVA
-// ====================
+
 const BIRTHDAY = new Date(2025, 4, 10, 20, 0, 0);
 
 function updateCountdown() {
@@ -29,10 +27,7 @@ function updateCountdown() {
 updateCountdown();
 setInterval(updateCountdown, 1000);
 
-// ====================
-// GALERIA - ADICIONAR FOTOS DINAMICAMENTE
-// ====================
-let fotoCount = 4; // já temos 4 fotos iniciais
+
 
 const galeriaGrid = document.getElementById('galeriaGrid');
 const addFotoBtn = document.getElementById('addFotoBtn');
@@ -57,7 +52,7 @@ function adicionarNovaFoto() {
     <div class="foto-legenda">${legenda}</div>
   `;
   
-  // efeito de clique para "simular" troca de foto
+ 
   const placeholder = novaFoto.querySelector('.foto-placeholder');
   placeholder.style.cursor = 'pointer';
   placeholder.addEventListener('click', () => {
@@ -71,7 +66,7 @@ function adicionarNovaFoto() {
   galeriaGrid.appendChild(novaFoto);
   fotoCount++;
   
-  // feedback suave
+
   const msg = document.createElement('div');
   msg.style.position = 'fixed';
   msg.style.bottom = '20px';
@@ -91,7 +86,6 @@ if (addFotoBtn) {
   addFotoBtn.addEventListener('click', adicionarNovaFoto);
 }
 
-// Inicializa com clique nos placeholders existentes
 document.querySelectorAll('.foto-placeholder').forEach(placeholder => {
   placeholder.addEventListener('click', function() {
     const legendaElement = this.closest('.foto-card')?.querySelector('.foto-legenda');
@@ -103,9 +97,7 @@ document.querySelectorAll('.foto-placeholder').forEach(placeholder => {
   });
 });
 
-// ====================
-// FORMULÁRIO RSVP
-// ====================
+
 const form = document.getElementById('rsvpForm');
 const feedback = document.getElementById('formFeedback');
 
@@ -127,7 +119,7 @@ if (form) {
     feedback.style.color = '#7c3a5c';
     feedback.innerHTML = `✨ obrigado, ${nome}! já tô feliz sabendo que você vem ${acompanhantes ? `(${acompanhantes})` : ''}. te aguardo com um abraço! ✨`;
     
-    // limpa alguns campos
+   
     document.getElementById('nome').value = '';
     document.getElementById('email').value = '';
     if (document.getElementById('obs')) document.getElementById('obs').value = '';
@@ -138,9 +130,7 @@ if (form) {
   });
 }
 
-// ====================
-// SCROLL SUAVE
-// ====================
+
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function(e) {
     const targetId = this.getAttribute('href');
@@ -153,9 +143,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
-// ====================
-// MAPA RESPONSIVO
-// ====================
+
 function ajustarMapa() {
   const mapa = document.querySelector('.mapa-placeholder iframe');
   if (mapa && window.innerWidth < 768) {

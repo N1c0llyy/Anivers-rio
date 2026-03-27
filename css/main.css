@@ -1,6 +1,4 @@
-/* ====================
-   VARIÁVEIS - TONS ROXOS NATURAIS
-   ==================== */
+
 :root {
   --roxo-deep: #2d1b3a;
   --roxo-medio: #7c3a5c;
@@ -35,7 +33,7 @@ body {
   padding: 0 24px;
 }
 
-/* tipografia mais suave */
+
 h1, h2, .hero-name {
   font-family: 'Playfair Display', serif;
   font-weight: 500;
@@ -60,7 +58,7 @@ h2 {
   margin-bottom: 1rem;
 }
 
-/* Navegação */
+
 .nav {
   padding: 1rem 0;
   position: sticky;
@@ -111,7 +109,7 @@ h2 {
   border-radius: 40px;
 }
 
-/* Hero */
+
 .hero {
   padding: 3rem 0 4rem;
 }
@@ -217,7 +215,7 @@ h2 {
   opacity: 0.6;
 }
 
-/* Sobre */
+
 .sobre {
   padding: 4rem 0;
 }
@@ -281,7 +279,7 @@ h2 {
   color: var(--roxo-soft);
 }
 
-/* Galeria */
+
 .galeria {
   padding: 4rem 0;
   background: var(--roxo-pale);
@@ -370,7 +368,7 @@ h2 {
   opacity: 0.7;
 }
 
-/* Contagem */
+
 .contagem {
   padding: 3rem 0;
 }
@@ -419,7 +417,7 @@ h2 {
   font-size: 0.9rem;
 }
 
-/* Local */
+
 .local {
   padding: 3rem 0;
 }
@@ -491,7 +489,7 @@ h2 {
   border: 0;
 }
 
-/* RSVP */
+
 .rsvp-section {
   padding: 4rem 0;
 }
@@ -576,7 +574,7 @@ h2 {
   font-size: 0.85rem;
 }
 
-/* Footer */
+
 .footer {
   text-align: center;
   padding: 2.5rem;
@@ -594,7 +592,7 @@ h2 {
   margin-top: 0.5rem;
 }
 
-/* Responsivo */
+
 @media (max-width: 768px) {
   .nav-container {
     flex-direction: column;
@@ -619,11 +617,7 @@ h2 {
     gap: 0.8rem;
   }
 }
-/* ====================
-   AJUSTES PARA IMAGENS NÃO FICAREM ESTRICADAS
-   ==================== */
 
-/* Imagem do hero (topo) */
 .hero-foto {
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -631,7 +625,7 @@ h2 {
   border-radius: 32px;
 }
 
-/* Imagens da galeria */
+
 .foto-galeria {
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -640,7 +634,7 @@ h2 {
   border-radius: 24px 24px 0 0;
 }
 
-/* Remove o placeholder antigo que não usamos mais */
+
 .foto-placeholder {
   display: none;
 }
