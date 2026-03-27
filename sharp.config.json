@@ -1,0 +1,14 @@
+{
+  "input": "assets/images/raw",
+  "output": "assets/images/optimized",
+  "formats": ["webp", "avif"],
+  "quality": 85,
+  "sizes": [
+    { "width": 320, "suffix": "sm" },
+    { "width": 768, "suffix": "md" },
+    { "width": 1280, "suffix": "lg" },
+    { "width": 1920, "suffix": "xl" }
+  ],
+  "progressive": true,
+  "withMetadata": false
+}

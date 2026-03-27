@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Vem comemorar comigo! 03 de Outubro - um dia especial pra gente se encontrar">
+  <meta name="theme-color" content="#7c3a5c">
+  <title>Meu aniversário</title>
+  
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+
+<nav class="nav">
+  <div class="container nav-container">
+    <span class="nav-logo">✨ 03.10</span>
+    <div class="nav-links">
+      <a href="#sobre">sobre</a>
+      <a href="#fotos">memórias</a>
+      <a href="#local">local</a>
+      <a href="#rsvp" class="nav-rsvp">confirmar</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero com imagem -->
+<section class="hero">
+  <div class="container hero-container">
+    <div class="hero-text">
+      <span class="hero-badge">você é especial por isso tá aqui</span>
+      <h1 class="hero-name">Nickk</h1>
+      <p class="hero-date">03 de Outubro · 20h</p>
+      <p class="hero-desc">um encontro pra celebrar a vida, rir junto e criar mais memórias boas. <br>vem do jeito que você é.</p>
+      <div class="hero-buttons">
+        <a href="#rsvp" class="btn-primary">vou estar lá</a>
+        <a href="#local" class="btn-outline">como chegar</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <!-- SUBSTITUA "sua-foto.jpg" pelo nome da sua imagem -->
+      <img src="images/imgprincipal.jpg" alt="foto do victor" class="hero-foto">
+    </div>
+  </div>
+</section>
+
+<!-- Sobre / história pessoal -->
+<section id="sobre" class="sobre">
+  <div class="container">
+    <div class="sobre-grid">
+      <div class="sobre-texto">
+        <span class="tag">um pouquinho</span>
+        <h2>não é só um aniversário</h2>
+        <p>Sabe aqueles momentos que a gente guarda no coração? quero que esse seja um deles. música boa, gente querida, conversa gostosa e muita diversão.</p>
+  
+        <div class="sobre-detalhe">
+          <i class="fas fa-music"></i>
+          <span>playlist colaborativa — manda suas preferidas</span>
+        </div>
+      </div>
+      <div class="sobre-frase">
+        <div class="frase-card">
+          <i class="fas fa-quote-left"></i>
+          <p>Aniversário tem todo ano… mas esse você não pode perder</p>
+          <span>— com carinho, Nick</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA DE FOTOS -->
+<section id="fotos" class="galeria">
+  <div class="container">
+    <div class="galeria-header">
+      <span class="tag">memórias</span>
+      <h2>Momentos que a gente já viveu</h2>
+      <p>✨</p>
+    </div>
+    
+    <div class="galeria-grid" id="galeriaGrid">
+      <!-- Foto 1 - SUBSTITUA pelo nome da sua imagem -->
+      <div class="foto-card">
+        <img src="images/img4.jpg" alt="memória especial" class="foto-galeria">
+        <div class="foto-legenda">"rolê inesquecível"</div>
+      </div>
+      <!-- Foto 2 -->
+      <div class="foto-card">
+        <img src="images/img2.jpg" alt="memória especial" class="foto-galeria">
+        <div class="foto-legenda">"risos garantidos"</div>
+      </div>
+      <!-- Foto 3 -->
+      <div class="foto-card">
+        <img src="images/img3.jpg" alt="memória especial" class="foto-galeria">
+        <div class="foto-legenda">"amigos pra vida"</div>
+      </div>
+      <!-- Foto 4 -->
+      <div class="foto-card">
+        <img src="images/img1.jpg" alt="memória especial" class="foto-galeria">
+        <div class="foto-legenda">"aquele registro"</div>
+      </div>
+    </div>
+    
+    <div class="galeria-actions">
+      <button id="addFotoBtn" class="btn-add-foto">
+        <i class="fas fa-plus-circle"></i> adicionar outra memória
+      </button>
+      <p class="galeria-nota">* depois da festa, vamos atualizar com as fotos novas!</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contagem regressiva -->
+<section class="contagem">
+  <div class="container">
+    <div class="contagem-card">
+      <span class="tag">faltam só</span>
+      <div class="countdown-wrapper" id="countdown-timer">
+        <div class="countdown-item"><span id="days">00</span><label>dias</label></div>
+        <div class="countdown-item"><span id="hours">00</span><label>horas</label></div>
+        <div class="countdown-item"><span id="minutes">00</span><label>min</label></div>
+        <div class="countdown-item"><span id="seconds">00</span><label>seg</label></div>
+      </div>
+      <p class="contagem-mensagem">já tô ansiosa pra te ver por aqui 💜</p>
+    </div>
+  </div>
+</section>
+
+<!-- Local -->
+<section id="local" class="local">
+  <div class="container">
+    <div class="local-card">
+      <div class="local-info">
+        <span class="tag">vai ser aqui</span>
+        <h2>um cantinho especial</h2>
+        <p><i class="fas fa-location-dot"></i> Espaço Villa das Flores</p>
+        <p class="endereco">Alameda das Acácias, 777 - Jardim Paulista, SP</p>
+        <p class="horario"><i class="far fa-clock"></i> 20h até a gente cansar (ou amanhecer)</p>
+        <div class="local-dicas">
+          <i class="fas fa-car"></i> tem estacionamento tranquilo
+          <i class="fas fa-wheelchair"></i> acesso total
+        </div>
+        <a href="https://maps.google.com" target="_blank" class="btn-mapa">abrir no mapa <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="local-mapa">
+        <div class="mapa-placeholder">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.097828726242!2d-46.65821038445341!3d-23.56421628468047!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c7e2bf737d%3A0x7f4d172e123b2e5!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1712535432192!5m2!1spt-BR!2sbr"
+            allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section id="rsvp" class="rsvp-section">
+  <div class="container">
+    <div class="rsvp-card">
+      <div class="rsvp-emoji">🎀</div>
+      <h2>confirma que vai rolar?</h2>
+      <p>só pra eu saber quantas comidas preparar e guardar um abraço pra você</p>
+      
+      <form id="rsvpForm" class="rsvp-form">
+        <div class="form-row">
+          <input type="text" id="nome" placeholder="seu nome *" required>
+          <input type="email" id="email" placeholder="seu melhor email *" required>
+        </div>
+        <div class="form-row">
+          <select id="acompanhantes">
+            <option value="0">vou sozinho(a)</option>
+            <option value="1">vou com +1</option>
+            <option value="2">vou com +2</option>
+            <option value="3">vou com +3</option>
+          </select>
+          <select id="dieta">
+            <option value="nenhuma">sem restrições</option>
+            <option value="vegetariano">vegetariano</option>
+            <option value="vegano">vegano</option>
+            <option value="sem lactose">sem lactose</option>
+          </select>
+        </div>
+        <div class="form-obs">
+          <textarea id="obs" rows="2" placeholder="alguma observação? (música, alergia, recado fofo...)"></textarea>
+        </div>
+        <button type="submit" class="btn-confirmar"><i class="fas fa-heart"></i> quero ir!</button>
+        <p id="formFeedback" class="form-feedback"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>feito com <i class="fas fa-heart"></i> pra celebrar junto</p>
+    <p class="footer-small">Nick · 03 de Outubro · sua presença é tudo</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

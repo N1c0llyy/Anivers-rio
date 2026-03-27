@@ -1,0 +1,24 @@
+{
+  "name": "birthday-landing-page",
+  "version": "1.0.0",
+  "description": "Landing page responsiva para aniversário - tema roxo",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "build": "echo 'Build otimizado para produção'",
+    "optimize": "sharp-cli --config sharp.config.json"
+  },
+  "keywords": [
+    "birthday",
+    "landing-page",
+    "event",
+    "responsive",
+    "purple-theme"
+  ],
+  "author": "Victor",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "sharp-cli": "^5.0.0"
+  }
+}
