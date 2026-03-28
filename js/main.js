@@ -1,5 +1,5 @@
 
-const BIRTHDAY = new Date(2025, 4, 10, 20, 0, 0);
+const BIRTHDAY = new Date(2026, 9, 3, 20, 0, 0);
 
 function updateCountdown() {
   const now = new Date();
@@ -10,6 +10,22 @@ function updateCountdown() {
     document.getElementById('hours').innerText = '00';
     document.getElementById('minutes').innerText = '00';
     document.getElementById('seconds').innerText = '00';
+    
+   
+    const countdownSection = document.querySelector('.countdown-section');
+    if (countdownSection) {
+      const msg = document.createElement('div');
+      msg.style.textAlign = 'center';
+      msg.style.marginTop = '20px';
+      msg.style.fontSize = '1.2rem';
+      msg.style.fontWeight = 'bold';
+      msg.style.color = 'var(--roxo-destaque)';
+      msg.innerHTML = '🎉 HOJE É O DIA! FESTA COMEÇA AGORA! 🎉';
+      if (!document.querySelector('.hoje-msg')) {
+        msg.className = 'hoje-msg';
+        countdownSection.parentNode.insertBefore(msg, countdownSection.nextSibling);
+      }
+    }
     return;
   }
   
@@ -26,133 +42,3 @@ function updateCountdown() {
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
-
-
-
-const galeriaGrid = document.getElementById('galeriaGrid');
-const addFotoBtn = document.getElementById('addFotoBtn');
-
-const legendasSugeridas = [
-  '"momento especial"', '"só os amigos"', '"aquele clique"', '"memória boa"',
-  '"felicidade pura"', '"pra recordar"', '"sorriso sincero"', '"dia perfeito"'
-];
-
-function adicionarNovaFoto() {
-  const novaFoto = document.createElement('div');
-  novaFoto.className = 'foto-card';
-  
-  const legendaIndex = fotoCount % legendasSugeridas.length;
-  const legenda = legendasSugeridas[legendaIndex];
-  
-  novaFoto.innerHTML = `
-    <div class="foto-placeholder">
-      <i class="fas fa-plus-circle"></i>
-      <span>nova memória ✨</span>
-    </div>
-    <div class="foto-legenda">${legenda}</div>
-  `;
-  
- 
-  const placeholder = novaFoto.querySelector('.foto-placeholder');
-  placeholder.style.cursor = 'pointer';
-  placeholder.addEventListener('click', () => {
-    const novaLegenda = prompt('escreve uma legenda pra essa foto:', legenda);
-    if (novaLegenda) {
-      novaFoto.querySelector('.foto-legenda').innerText = novaLegenda;
-    }
-    placeholder.innerHTML = '<i class="fas fa-camera"></i><span>foto sua aqui 💜</span>';
-  });
-  
-  galeriaGrid.appendChild(novaFoto);
-  fotoCount++;
-  
-
-  const msg = document.createElement('div');
-  msg.style.position = 'fixed';
-  msg.style.bottom = '20px';
-  msg.style.right = '20px';
-  msg.style.background = 'var(--roxo-medio)';
-  msg.style.color = 'white';
-  msg.style.padding = '8px 16px';
-  msg.style.borderRadius = '40px';
-  msg.style.fontSize = '0.8rem';
-  msg.style.zIndex = '1000';
-  msg.innerText = '✨ nova memória adicionada!';
-  document.body.appendChild(msg);
-  setTimeout(() => msg.remove(), 2000);
-}
-
-if (addFotoBtn) {
-  addFotoBtn.addEventListener('click', adicionarNovaFoto);
-}
-
-document.querySelectorAll('.foto-placeholder').forEach(placeholder => {
-  placeholder.addEventListener('click', function() {
-    const legendaElement = this.closest('.foto-card')?.querySelector('.foto-legenda');
-    const nova = prompt('escreve uma legenda pra essa foto:', legendaElement?.innerText || 'momento especial');
-    if (nova && legendaElement) {
-      legendaElement.innerText = nova;
-    }
-    this.innerHTML = '<i class="fas fa-camera"></i><span>foto sua aqui 💜</span>';
-  });
-});
-
-
-const form = document.getElementById('rsvpForm');
-const feedback = document.getElementById('formFeedback');
-
-if (form) {
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    
-    const nome = document.getElementById('nome')?.value.trim();
-    const email = document.getElementById('email')?.value.trim();
-    
-    if (!nome || !email) {
-      feedback.style.color = '#b8738a';
-      feedback.innerHTML = '💜 ah, coloca teu nome e email pra eu saber quem é você!';
-      return;
-    }
-    
-    const acompanhantes = document.getElementById('acompanhantes')?.options[document.getElementById('acompanhantes').selectedIndex]?.text;
-    
-    feedback.style.color = '#7c3a5c';
-    feedback.innerHTML = `✨ obrigado, ${nome}! já tô feliz sabendo que você vem ${acompanhantes ? `(${acompanhantes})` : ''}. te aguardo com um abraço! ✨`;
-    
-   
-    document.getElementById('nome').value = '';
-    document.getElementById('email').value = '';
-    if (document.getElementById('obs')) document.getElementById('obs').value = '';
-    
-    setTimeout(() => {
-      if (feedback.innerHTML.includes('obrigado')) feedback.innerHTML = '';
-    }, 5000);
-  });
-}
-
-
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function(e) {
-    const targetId = this.getAttribute('href');
-    if (targetId === '#') return;
-    const target = document.querySelector(targetId);
-    if (target) {
-      e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  });
-});
-
-
-function ajustarMapa() {
-  const mapa = document.querySelector('.mapa-placeholder iframe');
-  if (mapa && window.innerWidth < 768) {
-    mapa.style.height = '250px';
-  } else if (mapa) {
-    mapa.style.height = '100%';
-  }
-}
-window.addEventListener('resize', ajustarMapa);
-ajustarMapa();
-
-console.log('🎉 página carregada com carinho!');
