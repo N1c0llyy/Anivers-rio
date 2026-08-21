@@ -2,12 +2,6 @@
 
 Este projeto consiste em um **convite digital de aniversário interativo**, desenvolvido com uma interface personalizada e responsiva para apresentar as informações do evento de forma moderna e atrativa.
 
-## Sobre o projeto
-
-O projeto foi desenvolvido com o objetivo de criar um convite digital que pudesse ser acessado diretamente pelo navegador, reunindo todas as informações importantes da comemoração em uma única página.
-
-Além das informações do evento, o convite conta com elementos interativos para tornar a experiência mais dinâmica.
-
 ## Objetivo
 
 Demonstrar de forma prática:
