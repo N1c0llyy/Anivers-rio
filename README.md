@@ -4,7 +4,8 @@ Um projeto de convite digital de aniversário, desenvolvido para apresentar as i
 
 A proposta foi criar uma página simples e moderna que pudesse funcionar como um convite online, reunindo as principais informações do evento em um único lugar.
 
- Funcionalidades
+ ✨ Funcionalidades
+ 
  Apresentação do convite de aniversário
  Cronômetro de contagem regressiva para o evento
  Informações sobre data e horário do evento
@@ -14,11 +15,13 @@ A proposta foi criar uma página simples e moderna que pudesse funcionar como um
  Interface personalizada com elementos visuais relacionados ao tema da comemoração
 
 🛠️ Tecnologias utilizadas
+
 HTML5 — estrutura da página
 CSS3 — estilização e responsividade
 JavaScript — funcionalidades e interações da página
 
 🎨 Objetivo do projeto
+
 O projeto foi desenvolvido como uma forma de praticar a criação de páginas web completas, trabalhando principalmente com:
 
 Estruturação de páginas com HTML;
