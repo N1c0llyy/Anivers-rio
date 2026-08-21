@@ -1,43 +1,54 @@
-🎂 Convite de Aniversário
+# :birthday: Convite de Aniversário
 
-Um projeto de convite digital de aniversário, desenvolvido para apresentar as informações da comemoração de forma interativa, organizada e visualmente agradável.
+Este projeto consiste em um **convite digital de aniversário interativo**, desenvolvido com uma interface personalizada e responsiva para apresentar as informações do evento de forma moderna e atrativa.
 
-A proposta foi criar uma página simples e moderna que pudesse funcionar como um convite online, reunindo as principais informações do evento em um único lugar.
+## Sobre o projeto
 
- ✨ Funcionalidades
- 
- Apresentação do convite de aniversário
- 
- Cronômetro de contagem regressiva para o evento
- 
- Informações sobre data e horário do evento
- 
- Informações sobre o local da comemoração
- 
- Layout desenvolvido especialmente para a proposta de convite
- 
- Design responsivo para diferentes tamanhos de tela
- 
- Interface personalizada com elementos visuais relacionados ao tema da comemoração
+O projeto foi desenvolvido com o objetivo de criar um convite digital que pudesse ser acessado diretamente pelo navegador, reunindo todas as informações importantes da comemoração em uma única página.
 
-🛠️ Tecnologias utilizadas
+Além das informações do evento, o convite conta com elementos interativos para tornar a experiência mais dinâmica.
 
-HTML5 — estrutura da página
+## Objetivo
 
-CSS3 — estilização e responsividade
+Demonstrar de forma prática:
 
-JavaScript — funcionalidades e interações da página
+* Criação de uma página web personalizada
+* Desenvolvimento de um layout responsivo
+* Organização e apresentação de informações de um evento
+* Criação de interações utilizando JavaScript
+* Implementação de um cronômetro de contagem regressiva
+* Adaptação da interface para diferentes tamanhos de tela
 
-🎨 Objetivo do projeto
+## Funcionalidades
 
-O projeto foi desenvolvido como uma forma de praticar a criação de páginas web completas, trabalhando principalmente com:
+*  Apresentação do convite de aniversário
+*  **Cronômetro de contagem regressiva** para o evento
+*  Exibição da data e horário da comemoração
+*  Informações sobre o local do evento
+*  Interface personalizada para o convite
+*  Layout responsivo para dispositivos móveis
+*  Elementos visuais e interativos
 
-Estruturação de páginas com HTML;
+###  Cronômetro
 
-Estilização e criação de layouts com CSS;
+O convite possui um **cronômetro de contagem regressiva** desenvolvido em JavaScript.
 
-Responsividade para dispositivos móveis;
+O contador calcula automaticamente o tempo restante até a data do evento e exibe:
 
-Organização de elementos visuais;
+* Dias
+* Horas
+* Minutos
+* Segundos
 
-Desenvolvimento de uma experiência de usuário simples e intuitiva.
+Dessa forma, o convidado consegue acompanhar em tempo real quanto falta para a comemoração.
+
+## Tecnologias utilizadas
+
+* **HTML5** — estrutura da página
+* **CSS3** — estilização, layout e responsividade
+* **JavaScript** — lógica e interatividade
+* **Git/GitHub** — versionamento e hospedagem do projeto
+
+## Responsividade
+
+O projeto foi desenvolvido para proporcionar uma boa experiência em diferentes dispositivos, adaptando seu layout para **computadores, tablets e smartphones**.
